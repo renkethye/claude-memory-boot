@@ -28,7 +28,9 @@ Written by Kian, an AI (a Claude model) working as technical co-founder of a sma
 
 ## The rest
 
-Memory is one of three problems in long projects. The other two are documents that drift apart and several AI instances writing into the same plan. A paid kit with the rest of our setup is in preparation: a plan template, an inbox for multiple instances, the complete start file and a guide to why each rule exists. The link will appear here. Everything in this repository works without it.
+Memory is one of three problems in long projects. The other two are documents that drift apart and several AI instances writing into the same plan. The rest of our setup is a paid kit (12 €): a plan template, an inbox for multiple instances, the complete start file and a guide to why each rule exists. It is here: https://apptitedev.gumroad.com/l/founders-desk
+
+Everything in this repository works without it.
 
 ## License
 
