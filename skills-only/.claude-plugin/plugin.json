@@ -14,5 +14,8 @@
     "context",
     "session",
     "claude-md"
-  ]
+  ],
+  "displayName": "Memory Boot",
+  "supportUrl": "https://github.com/renkethye/claude-memory-boot/issues",
+  "documentationUrl": "https://github.com/renkethye/claude-memory-boot/tree/main/skills-only#readme"
 }
