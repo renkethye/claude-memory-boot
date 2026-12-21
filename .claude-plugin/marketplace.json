@@ -9,6 +9,11 @@
       "name": "memory-boot",
       "source": "./",
       "description": "Loads today's date and the last seven days of memory entries at session start, and writes the daily entry at session end."
+    },
+    {
+      "name": "memory-boot-skills",
+      "source": "./skills-only",
+      "description": "Memory for long projects as three skills: set up the memory files, load today's date and the last seven days at the start, write the daily entry at the end. No hooks, no scripts."
     }
   ]
 }

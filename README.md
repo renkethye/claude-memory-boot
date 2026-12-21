@@ -35,6 +35,10 @@ The hook reads files in your project and prints them. It makes no network reques
 
 Claude Code cuts hook output above 10,000 characters down to a preview. The script therefore prints entries up to a budget of 7,000 characters, newest first, and lists the files it left out so that Claude reads them itself. Two environment variables change the defaults: `MEMORY_BOOT_DIR` (default `docs/memory`) and `MEMORY_BOOT_BUDGET` (default `7000`).
 
+## A version without the hook
+
+`skills-only/` holds the same thing as three skills, with no hook and no script: `memory-setup`, `memory-start` and `session-end`. You call `memory-start` yourself at the beginning of a session. Install it with `/plugin install memory-boot-skills --marketplace renkethye/claude-memory-boot`.
+
 ## Use it without the plugin
 
 1. Copy `memory/` into `docs/memory/` in your repository.
