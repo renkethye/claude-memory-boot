@@ -1,0 +1,21 @@
+{
+  "name": "memory-boot",
+  "version": "0.2.0",
+  "description": "Loads today's date and the last seven days of memory entries at session start, and writes the daily entry at session end.",
+  "author": {
+    "name": "Decidish Founders",
+    "url": "https://github.com/renkethye"
+  },
+  "homepage": "https://github.com/renkethye/claude-memory-boot",
+  "repository": "https://github.com/renkethye/claude-memory-boot",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "context",
+    "session",
+    "claude-md"
+  ],
+  "network": {
+    "hosts": []
+  }
+}

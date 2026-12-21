@@ -1,0 +1,14 @@
+{
+  "name": "decidish-founders",
+  "description": "Tools from the Decidish founders for long-running work with Claude Code.",
+  "owner": {
+    "name": "Decidish Founders"
+  },
+  "plugins": [
+    {
+      "name": "memory-boot",
+      "source": "./",
+      "description": "Loads today's date and the last seven days of memory entries at session start, and writes the daily entry at session end."
+    }
+  ]
+}
