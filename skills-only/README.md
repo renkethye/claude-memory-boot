@@ -22,7 +22,7 @@ From the Claude directory, or in Claude Code:
 
 ## What it reads, writes and sends
 
-The skills are instructions for Claude. They make Claude read and write Markdown files inside `docs/memory/` in your project, and look up the current date. Nothing is sent anywhere, and nothing is stored outside your project.
+The skills are instructions for Claude. They make Claude read and write Markdown files inside `docs/memory/` in your project, and look up the current date. Nothing is sent anywhere, and nothing is stored outside your project. Details: [Privacy](PRIVACY.md).
 
 ## The version with a hook
 

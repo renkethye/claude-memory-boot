@@ -17,5 +17,6 @@
   ],
   "displayName": "Memory Boot",
   "supportUrl": "https://github.com/renkethye/claude-memory-boot/issues",
-  "documentationUrl": "https://github.com/renkethye/claude-memory-boot/tree/main/skills-only#readme"
+  "documentationUrl": "https://github.com/renkethye/claude-memory-boot/tree/main/skills-only#readme",
+  "privacyPolicyUrl": "https://github.com/renkethye/claude-memory-boot/blob/main/skills-only/PRIVACY.md"
 }
